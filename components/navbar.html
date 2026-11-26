@@ -1,0 +1,276 @@
+<style>
+  /* =========================
+     NAVBAR LINK HOVER
+     ========================= */
+
+  .nav-link {
+    position: relative;
+    display: inline-block;
+  }
+
+  .nav-link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 0;
+    height: 1px;
+    background: currentColor;
+    transition: width 0.3s ease;
+  }
+
+  .nav-link:hover::after {
+    width: 100%;
+  }
+</style>
+
+
+<header
+  id="navbar"
+  class="fixed top-0 left-0 w-full z-50 bg-transparent text-white transition-all duration-300"
+>
+  <nav
+    class="max-w-7xl mx-auto px-6 lg:px-8 h-20
+           flex items-center justify-between"
+  >
+
+  <!-- Logo -->
+<a href="index.html" class="flex items-center">
+
+  <img
+    id="logoImage"
+    src="./images/logo/logo.png"
+    alt="Shree Marbles"
+    class="h-16 w-auto object-contain brightness-0 invert"
+  >
+
+</a>
+
+
+    <!-- Desktop Navigation -->
+    <div class="hidden lg:flex items-center gap-8">
+
+      <!-- Home -->
+      <a
+        href="index.html"
+        class="nav-link text-sm text-white hover:text-white transition-colors duration-300"
+      >
+        Home
+      </a>
+
+
+<!-- Products -->
+
+
+<div class="relative group">
+
+  <a
+    href="./products.html"
+  class="nav-link text-sm text-white hover:text-white transition-colors duration-300"
+  >
+    Products
+
+    <span
+      class="text-[9px] transition-transform duration-300 group-hover:rotate-180"
+    >
+      ▼
+    </span>
+  </a>
+
+
+  <!-- Dropdown -->
+  <div
+  class="absolute top-full left-0 mt-5 w-60
+         bg-white/95 backdrop-blur-xl
+         border border-black/10
+         rounded-2xl
+         shadow-2xl
+         p-2
+         opacity-0 invisible translate-y-3
+         group-hover:opacity-100
+         group-hover:visible
+         group-hover:translate-y-0
+         transition-all duration-300"
+>
+
+    <a
+  href="./marble.html"
+  class="block rounded-xl px-4 py-3 text-sm text-gray-700
+         hover:bg-gray-100 hover:text-black
+         transition-all duration-300"
+>
+  Marble
+</a>
+
+<a
+  href="./temple-marble.html"
+  class="block rounded-xl px-4 py-3 text-sm text-gray-700
+         hover:bg-gray-100 hover:text-black
+         transition-all duration-300"
+>
+  Temple Marble
+</a>
+
+<a
+  href="./marble-fountains.html"
+  class="block rounded-xl px-4 py-3 text-sm text-gray-700
+         hover:bg-gray-100 hover:text-black
+         transition-all duration-300"
+>
+  Marble Fountains
+</a>
+
+  </div>
+
+</div>
+
+
+      <!-- Blog -->
+      <a
+        href="blog.html"
+      class="nav-link text-sm text-white hover:text-white transition-colors duration-300"
+      >
+        Blog
+      </a>
+
+
+      <!-- About -->
+      <a
+        href="about.html"
+     class="nav-link text-sm text-white hover:text-white transition-colors duration-300"
+      >
+        About Us
+      </a>
+
+
+      <!-- Contact -->
+      <a
+        href="contact.html"
+      class="nav-link text-sm text-white hover:text-white transition-colors duration-300"
+      >
+        Contact Us
+      </a>
+
+    </div>
+
+
+    <!-- Mobile Menu Button -->
+     
+<button
+  id="menuBtn"
+  type="button"
+  class="lg:hidden relative z-50 flex h-10 w-10 items-center justify-center
+         text-2xl text-white transition-colors duration-300"
+  aria-label="Open menu"
+>
+  ☰
+</button>
+
+  </nav>
+
+
+  <!-- Mobile Navigation -->
+  <div
+    id="mobileMenu"
+    class="hidden lg:hidden bg-white border-t border-gray-100"
+  >
+
+    <div class="px-6 py-6 space-y-5">
+
+      <a
+        href="index.html"
+        class="block text-sm text-gray-700"
+      >
+        Home
+      </a>
+
+
+      <!-- Mobile Products -->
+     <!-- Mobile Products -->
+<div>
+
+  <div class="w-full flex items-center justify-between">
+
+    <!-- Products Page -->
+    <a
+      href="./products.html"
+      class="text-sm text-gray-700"
+    >
+      Products
+    </a>
+
+    <!-- Dropdown Arrow -->
+    <button
+      id="productsBtn"
+      type="button"
+      class="text-sm text-gray-700 px-2"
+    >
+      <span
+        id="productsArrow"
+        class="inline-block transition-transform duration-300"
+      >
+        ▼
+      </span>
+    </button>
+
+  </div>
+
+
+  <!-- Products Dropdown -->
+  <div
+    id="productsMenu"
+    class="hidden pl-5 mt-4 space-y-4"
+  >
+
+    <a
+      href="./marble.html"
+      class="block text-sm text-gray-500 hover:text-amber-700"
+    >
+      Marble
+    </a>
+
+    <a
+      href="./temple-marble.html"
+      class="block text-sm text-gray-500 hover:text-amber-700"
+    >
+      Temple Marble
+    </a>
+
+    <a
+      href="./marble-fountains.html"
+      class="block text-sm text-gray-500 hover:text-amber-700"
+    >
+      Marble Fountains
+    </a>
+
+  </div>
+
+</div>
+
+
+      <a
+        href="blog.html"
+        class="block text-sm text-gray-700"
+      >
+        Blog
+      </a>
+
+      <a
+        href="about.html"
+        class="block text-sm text-gray-700"
+      >
+        About Us
+      </a>
+
+      <a
+        href="contact.html"
+        class="block text-sm text-gray-700"
+      >
+        Contact Us
+      </a>
+
+    </div>
+
+  </div>
+
+</header>

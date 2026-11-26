@@ -1,0 +1,107 @@
+/* =========================
+   GLOBAL MOBILE OVERFLOW FIX
+   ========================= */
+
+html,
+body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+img {
+  max-width: 100%;
+}
+
+main,
+section,
+header,
+footer {
+  max-width: 100%;
+}
+
+.grid > *,
+.flex > * {
+  min-width: 0;
+}
+
+/* =========================
+   MODERN DESIGN SYSTEM
+   ========================= */
+
+:root {
+  --black: #0a0a0a;
+  --ivory: #f5f2ec;
+  --white: #ffffff;
+  --stone: #8a8175;
+  --light-stone: #e9e5de;
+}
+
+
+/* =========================
+   GLOBAL TYPOGRAPHY
+   ========================= */
+
+body {
+  font-family: "Manrope", sans-serif;
+  background: var(--ivory);
+  color: var(--black);
+}
+
+
+/* Luxury Headings */
+
+.font-serif {
+  font-family: "Playfair Display", serif;
+}
+
+
+/* =========================
+   TEMPLE CRAFTSMANSHIP ANIMATION
+========================= */
+
+.temple-craftsmanship-image {
+  opacity: 0;
+  transform: translateX(-60px);
+  transition: opacity 1.2s ease, transform 1.2s ease;
+}
+
+.temple-craftsmanship-content {
+  opacity: 0;
+  transform: translateX(60px);
+  transition: opacity 1.2s ease, transform 1.2s ease;
+}
+
+.temple-craftsmanship-image.show,
+.temple-craftsmanship-content.show {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* =========================
+   TEMPLE CUSTOMIZATION ANIMATION
+========================= */
+
+.temple-customization-content {
+  opacity: 0;
+  transform: translateX(-60px);
+  transition: opacity 1.2s ease, transform 1.2s ease;
+}
+
+.temple-customization-image {
+  opacity: 0;
+  transform: translateX(60px);
+  transition: opacity 1.2s ease, transform 1.2s ease;
+}
+
+.temple-customization-content.show,
+.temple-customization-image.show {
+  opacity: 1;
+  transform: translateX(0);
+}

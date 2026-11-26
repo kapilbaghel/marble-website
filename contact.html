@@ -1,0 +1,934 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>Contact Us | Shree Marbles</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<style>
+ 
+  .contact-info-reveal {
+  opacity: 0;
+  transform: translateX(-50px);
+  transition:
+    opacity 1.2s ease,
+    transform 1.2s ease;
+}
+
+.contact-info-reveal.contact-info-show {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.contact-form-reveal {
+  opacity: 0;
+  transform: translateX(50px);
+  transition:
+    opacity 1.2s ease,
+    transform 1.2s ease;
+}
+
+.contact-form-reveal.contact-form-show {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.showroom-mandir-image,
+.showroom-fountain-image {
+  opacity: 0;
+  transform: translateY(50px);
+  transition:
+    opacity 1.2s ease,
+    transform 1.2s ease;
+}
+
+.showroom-mandir-image.showroom-image-show,
+.showroom-fountain-image.showroom-image-show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.showroom-content-reveal {
+  opacity: 0;
+  transform: translateX(50px);
+  transition:
+    opacity 1.2s ease,
+    transform 1.2s ease;
+}
+
+.showroom-content-reveal.showroom-content-show {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.location-box-reveal {
+  opacity: 0;
+  transform: translateY(50px);
+  transition:
+    opacity 1.3s ease,
+    transform 1.3s ease;
+}
+
+.location-box-reveal.location-box-show {
+  opacity: 1;
+  transform: translateY(0);
+}
+</style>
+</head>
+
+<body class="overflow-x-hidden">
+
+  <!-- ================= NAVBAR ================= -->
+
+  <div id="navbar-container"></div>
+
+<main>
+<!-- ================= CONTACT HERO ================= -->
+
+
+
+<div
+  id="heroSection"
+  data-image="./images/contact/contact-hero.jpg"
+  data-alt="Contact Shree Marbles"
+  data-breadcrumb="Home / Contact Us"
+  data-eyebrow="Contact Shree Marbles"
+  data-title="Let's Create <span class='block italic font-light'>Something Timeless.</span>"
+  data-description="Have a project in mind? Connect with us to explore premium marble, custom designs, and handcrafted creations for your space."
+  data-button=""
+  data-link=""
+></div>
+
+<!-- ================= GET IN TOUCH ================= -->
+
+<section class="bg-white py-20 sm:py-24 lg:py-32">
+
+  <div class="mx-auto max-w-7xl px-5 sm:px-6 lg:px-8">
+
+    <div class="grid gap-14 lg:grid-cols-2 lg:gap-24">
+
+      <!-- ================= LEFT : CONTACT INFO ================= -->
+
+      <div>
+
+        <p
+          class="text-xs font-medium uppercase tracking-[0.3em] text-gray-500"
+        >
+          Get in Touch
+        </p>
+
+        <h2
+          class="mt-4 font-serif text-4xl font-normal leading-tight sm:text-5xl"
+        >
+          We'd Love to
+          <br>
+          Hear From You
+        </h2>
+
+        <p
+          class="mt-6 max-w-lg text-sm leading-7 text-gray-600 sm:text-base sm:leading-8"
+        >
+          Whether you're looking for a handcrafted marble mandir,
+          an elegant fountain, or a custom marble creation, our team
+          is here to help you bring your vision to life.
+        </p>
+
+
+        <!-- CONTACT DETAILS -->
+
+        <div class="mt-10 space-y-8">
+
+          <!-- PHONE -->
+
+          <div class="flex items-start gap-5">
+
+            <div
+              class="flex h-11 w-11 shrink-0 items-center justify-center border border-gray-300 text-lg transition-all duration-300 hover:bg-black hover:text-white"
+            >
+              <svg
+  xmlns="http://www.w3.org/2000/svg"
+  fill="none"
+  viewBox="0 0 24 24"
+  stroke-width="1.5"
+  stroke="currentColor"
+  class="h-5 w-5"
+>
+  <path
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106a1.125 1.125 0 0 0-1.173.417l-.97 1.293a1.125 1.125 0 0 1-1.21.38 12.035 12.035 0 0 1-7.81-7.81 1.125 1.125 0 0 1 .38-1.21l1.293-.97c.36-.27.53-.72.417-1.173L6.146 2.852A1.125 1.125 0 0 0 5.055 2H3.375A2.25 2.25 0 0 0 1.125 4.25v2.5Z"
+  />
+</svg>
+            </div>
+
+            <div>
+
+              <p
+                class="text-xs font-medium uppercase tracking-[0.2em] text-gray-400"
+              >
+                Call Us
+              </p>
+
+              <a
+                href="tel:+919999999999"
+                class="mt-1 block text-sm text-gray-800 transition hover:text-gray-500 sm:text-base"
+              >
+                +91 99999 99999
+              </a>
+
+            </div>
+
+          </div>
+
+
+          <!-- EMAIL -->
+
+          <div class="flex items-start gap-5">
+
+            <div
+             class="flex h-11 w-11 shrink-0 items-center justify-center border border-gray-200 text-lg transition-all duration-300 hover:bg-black hover:text-white"
+            >
+              
+                <svg
+  xmlns="http://www.w3.org/2000/svg"
+  fill="none"
+  viewBox="0 0 24 24"
+  stroke-width="1.5"
+  stroke="currentColor"
+  class="h-5 w-5"
+>
+  <path
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25H4.5a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5H4.5a2.25 2.25 0 0 0-2.25 2.25m19.5 0-8.69 5.793a1.125 1.125 0 0 1-1.248 0L2.25 6.75"
+  />
+</svg>
+
+            </div>
+
+            <div>
+
+              <p
+                class="text-xs font-medium uppercase tracking-[0.2em] text-gray-400"
+              >
+                Email Us
+              </p>
+
+              <a
+                href="mailto:info@shreemarbles.com"
+                class="mt-1 block text-sm text-gray-800 transition hover:text-gray-500 sm:text-base"
+              >
+                info@shreemarbles.com
+              </a>
+
+            </div>
+
+          </div>
+
+
+          <!-- LOCATION -->
+
+          <div class="flex items-start gap-5">
+
+            <div
+             class="flex h-11 w-11 shrink-0 items-center justify-center border border-gray-200 text-lg transition-all duration-300 hover:bg-black hover:text-white"
+            >
+              
+            <svg
+  xmlns="http://www.w3.org/2000/svg"
+  fill="none"
+  viewBox="0 0 24 24"
+  stroke-width="1.5"
+  stroke="currentColor"
+  class="h-5 w-5"
+>
+  <path
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    d="M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"
+  />
+  <path
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    d="M19.5 10.5c0 7.142-7.5 10.5-7.5 10.5S4.5 17.642 4.5 10.5a7.5 7.5 0 1 1 15 0Z"
+  />
+</svg>
+
+
+            </div>
+
+            <div>
+
+              <p
+                class="text-xs font-medium uppercase tracking-[0.2em] text-gray-400"
+              >
+                Visit Us
+              </p>
+
+              <p
+                class="mt-1 max-w-sm text-sm leading-6 text-gray-700 sm:text-base"
+              >
+                Your Showroom Address,
+                <br>
+                Your City, India
+              </p>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <!-- ================= RIGHT : CONTACT FORM ================= -->
+
+<div
+  class="rounded-2xl bg-black bg-cover bg-center bg-no-repeat p-7 text-white shadow-2xl sm:p-10 lg:p-12 contact-form-reveal"
+  style="background-image: url('./images/contact/dark-marble.jpg');"
+>
+
+        <p
+          class="text-xs font-medium uppercase tracking-[0.25em] text-gray-500"
+        >
+          Send an Enquiry
+        </p>
+
+        <h3
+          class="mt-3 font-serif text-3xl sm:text-4xl"
+        >
+          Tell Us About Your Project
+        </h3>
+
+
+      <form id="project-form" class="mt-8 space-y-6">
+
+          <!-- NAME -->
+
+          <div>
+
+            <label
+              for="name"
+              class="mb-2 block text-xs font-medium uppercase tracking-[0.15em] text-gray-500"
+            >
+              Your Name
+            </label>
+
+            <input
+              id="name"
+              type="text"
+              placeholder="Enter your name"
+              class="w-full border-b border-gray-300 bg-transparent px-0 py-3 text-sm outline-none transition placeholder:text-gray-400 focus:border-white"
+            >
+
+          </div>
+
+
+          <!-- EMAIL -->
+
+          <div>
+
+            <label
+              for="email"
+              class="mb-2 block text-xs font-medium uppercase tracking-[0.15em] text-gray-500"
+            >
+              Email Address
+            </label>
+
+            <input
+              id="email"
+              type="email"
+              placeholder="Enter your email"
+              class="w-full border-b border-gray-300 bg-transparent px-0 py-3 text-sm outline-none transition placeholder:text-gray-400 focus:border-white"
+            >
+
+          </div>
+
+
+          <!-- PHONE -->
+
+          <div>
+
+            <label
+              for="phone"
+              class="mb-2 block text-xs font-medium uppercase tracking-[0.15em] text-gray-500"
+            >
+              Phone Number
+            </label>
+
+            <input
+              id="phone"
+              type="tel"
+              placeholder="Enter your phone number"
+              class="w-full border-b border-gray-300 bg-transparent px-0 py-3 text-sm outline-none transition placeholder:text-gray-400 focus:border-white"
+            >
+
+          </div>
+
+
+          <!-- REQUIREMENT -->
+
+          <div>
+
+            <label
+              for="requirement"
+              class="mb-2 block text-xs font-medium uppercase tracking-[0.15em] text-gray-500"
+            >
+              Your Requirement
+            </label>
+
+            <textarea
+              id="requirement"
+              rows="4"
+              placeholder="Tell us about your marble mandir, fountain or custom project"
+              class="w-full resize-none border-b border-gray-300 bg-transparent px-0 py-3 text-sm outline-none transition placeholder:text-gray-400 focus:border-black"
+            ></textarea>
+
+          </div>
+
+
+          <!-- BUTTON -->
+
+      <button
+  type="submit"
+  class="mt-2 inline-flex items-center justify-center rounded-full border border-black bg-white px-8 py-3.5 text-xs font-medium uppercase tracking-[0.2em] text-black transition-all duration-300 hover:bg-gray-200"
+>
+  Send Enquiry
+</button>
+
+        </form>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- ================= VISIT OUR SHOWROOM ================= -->
+
+<section class="bg-[#f5f3ef] py-20 sm:py-24 lg:py-32">
+
+  <div
+    class="mx-auto grid max-w-7xl items-center gap-12 px-5 sm:px-6 lg:grid-cols-[1.1fr_0.9fr] lg:gap-16 lg:px-8"
+  >
+
+    <!-- ================= LEFT : TWO IMAGES ================= -->
+
+    <div class="grid grid-cols-2 gap-4">
+
+      <!-- MARBLE MANDIR -->
+
+      <div class="group relative overflow-hidden rounded-2xl">
+
+        <img
+          src="./images/contact/showroom-mandir.jpg"
+          alt="Handcrafted marble mandir by Shree Marbles"
+         class="h-[430px] w-full object-cover transition-transform duration-700 group-hover:scale-[1.03] sm:h-[520px] lg:h-[600px] showroom-mandir-image"
+        >
+
+        <!-- Overlay -->
+
+        <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent"></div>
+
+        <!-- Content -->
+
+        <div class="absolute bottom-0 left-0 right-0 p-5 text-white sm:p-7">
+
+          <p
+            class="text-xs font-normal uppercase tracking-[0.2em] text-white/80"
+          >
+            Marble Mandirs
+          </p>
+
+          <p class="mt-2 font-serif text-xl sm:text-2xl">
+            Divine Spaces,
+            <br>
+            Crafted to Perfection
+          </p>
+
+        </div>
+
+      </div>
+
+
+      <!-- MARBLE FOUNTAIN -->
+
+      <div class="group relative overflow-hidden rounded-2xl">
+
+        <img
+          src="./images/contact/showroom-fountain.jpg"
+          alt="Elegant marble fountain by Shree Marbles"
+          class="h-[430px] w-full object-cover transition-transform duration-700 group-hover:scale-[1.03] sm:h-[520px] lg:h-[600px] showroom-fountain-image"
+        >
+
+        <!-- Overlay -->
+
+        <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent"></div>
+
+        <!-- Content -->
+
+        <div class="absolute bottom-0 left-0 right-0 p-5 text-white sm:p-7">
+
+          <p
+            class="text-xs font-normal uppercase tracking-[0.2em] text-white/80"
+          >
+            Marble Fountains
+          </p>
+
+          <p class="mt-2 font-serif text-xl sm:text-2xl">
+            Timeless Beauty
+            <br>
+            for Every Space
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+
+    <!-- ================= RIGHT : CONTENT ================= -->
+
+   <div class="showroom-content-reveal">
+
+      <p
+        class="text-xs font-medium uppercase tracking-[0.3em] text-gray-500"
+      >
+        Visit Our Showroom
+      </p>
+
+     <h2
+  class="mt-4 font-serif text-4xl font-normal leading-[1.1] sm:text-5xl lg:text-6xl tracking-tight"
+>
+        Explore Our
+        <br>
+        Exquisite Collections
+        <br>
+        In Person
+      </h2>
+
+      <div class="mt-7 h-px w-14 bg-[#8a8175]"></div>
+
+      <p
+        class="mt-7 max-w-lg text-sm leading-7 text-gray-600 sm:text-base sm:leading-8"
+      >
+        Step into our showroom and experience the timeless beauty
+        of natural marble. Discover handcrafted marble mandirs,
+        elegant fountains, and custom creations while exploring
+        their details, textures, and craftsmanship up close.
+      </p>
+
+
+      <!-- ================= SHOWROOM DETAILS ================= -->
+
+     <div class="mt-10 space-y-8">
+
+        <!-- ADDRESS -->
+
+        <div class="flex items-start gap-5">
+
+<div
+  class="group flex h-12 w-12 shrink-0 items-center justify-center border border-gray-400 text-gray-700 transition-all duration-300 hover:bg-black hover:text-white"
+>
+
+  <svg
+    xmlns="http://www.w3.org/2000/svg"
+    fill="none"
+    viewBox="0 0 24 24"
+    stroke-width="1.5"
+    stroke="currentColor"
+    class="h-5 w-5 transition-colors duration-300 group-hover:text-white"
+  >
+    <path
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      d="M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"
+    />
+
+    <path
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      d="M19.5 10.5c0 7.142-7.5 10.5-7.5 10.5S4.5 17.642 4.5 10.5a7.5 7.5 0 1 1 15 0Z"
+    />
+  </svg>
+
+</div>
+
+          <div>
+
+            <p
+              class="text-xs font-medium uppercase tracking-[0.2em] text-gray-400"
+            >
+              Our Showroom
+            </p>
+
+            <p
+              class="mt-2 text-sm leading-6 text-gray-700 sm:text-base"
+            >
+              Your Showroom Address,
+              <br>
+              Your City, India
+            </p>
+
+          </div>
+
+        </div>
+
+
+        <!-- PHONE -->
+
+        <div class="flex items-start gap-5">
+
+          <div
+           class="flex h-12 w-12 shrink-0 items-center justify-center border border-gray-400 text-gray-700 transition-all duration-300 hover:bg-black hover:text-white"
+          >
+
+            <!-- PHONE ICON -->
+
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  fill="none"
+  viewBox="0 0 24 24"
+  stroke="currentColor"
+  stroke-width="1.5"
+  class="h-5 w-5 transition-colors duration-300 group-hover:text-white"
+>
+  <path
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    d="M2.5 5.5A2.5 2.5 0 0 1 5 3h2.2a1.5 1.5 0 0 1 1.45 1.12l.75 2.9a1.5 1.5 0 0 1-.43 1.45L7.5 9.9a13.5 13.5 0 0 0 6.6 6.6l1.43-1.47a1.5 1.5 0 0 1 1.45-.43l2.9.75A1.5 1.5 0 0 1 21 16.8V19a2.5 2.5 0 0 1-2.5 2.5C9.94 21.5 2.5 14.06 2.5 5.5Z"
+  />
+</svg>
+
+          </div>
+
+          <div>
+
+            <p
+              class="text-xs font-medium uppercase tracking-[0.2em] text-gray-400"
+            >
+              Call Us
+            </p>
+
+            <a
+              href="tel:+919999999999"
+              class="mt-2 block text-sm text-gray-800 transition hover:text-gray-500 sm:text-base"
+            >
+              +91 99999 99999
+            </a>
+
+          </div>
+
+        </div>
+
+
+        <!-- EMAIL -->
+
+        <div class="flex items-start gap-5">
+
+        <div
+  class="group flex h-12 w-12 shrink-0 items-center justify-center border border-gray-400 text-gray-700 transition-all duration-300 hover:bg-black"
+>
+
+            <!-- EMAIL ICON -->
+
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  fill="none"
+  viewBox="0 0 24 24"
+  stroke-width="1.5"
+  stroke="currentColor"
+  class="h-5 w-5 transition-colors duration-300 group-hover:text-white"
+>
+  <path
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25H4.5a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0l-7.5-4.615A2.25 2.25 0 0 1 2.25 6.993V6.75"
+  />
+</svg>
+
+          </div>
+
+          <div>
+
+            <p
+              class="text-xs font-medium uppercase tracking-[0.2em] text-gray-400"
+            >
+              Email Us
+            </p>
+
+            <a
+              href="mailto:info@shreemarbles.com"
+              class="mt-2 block text-sm text-gray-800 transition hover:text-gray-500 sm:text-base"
+            >
+              info@shreemarbles.com
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <!-- ================= BUTTON ================= -->
+
+      <a
+        href="#"
+        class="mt-10 inline-flex items-center justify-center rounded-full border border-black bg-black px-8 py-3.5 text-xs font-medium uppercase tracking-[0.2em] text-white transition-all duration-300 hover:bg-transparent hover:text-black"
+      >
+        Get Directions
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ================= OUR LOCATION ================= -->
+
+<section class="bg-white py-20 sm:py-24 lg:py-32">
+
+  <div class="mx-auto max-w-7xl px-5 sm:px-6 lg:px-8">
+
+    <!-- HEADING -->
+
+    <div class="max-w-2xl">
+
+      <p
+        class="text-xs font-medium uppercase tracking-[0.3em] text-gray-500"
+      >
+        Our Location
+      </p>
+
+      <h2
+        class="mt-4 font-serif text-4xl font-medium leading-tight sm:text-5xl"
+      >
+        Come Visit
+        <br>
+        Our Showroom
+      </h2>
+
+    </div>
+
+
+    <!-- LOCATION CONTENT -->
+
+ <div
+  class="mt-12 grid overflow-hidden rounded-2xl bg-[#f5f3ef] lg:grid-cols-[1.3fr_0.7fr] location-box-reveal"
+>
+
+      <!-- ================= MAP ================= -->
+
+      <div
+        class="relative min-h-[400px] bg-[#e8e5df] sm:min-h-[500px]"
+      >
+
+        <!-- MAP PLACEHOLDER -->
+
+        <div class="absolute inset-0 flex items-center justify-center">
+
+          <div class="text-center">
+
+            <div
+              class="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-black text-white"
+            >
+
+              <!-- LOCATION ICON -->
+
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke-width="1.5"
+                stroke="currentColor"
+                class="h-7 w-7"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"
+                />
+
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M19.5 10.5c0 7.142-7.5 10.5-7.5 10.5S4.5 17.642 4.5 10.5a7.5 7.5 0 1 1 15 0Z"
+                />
+              </svg>
+
+            </div>
+
+            <p
+              class="mt-5 font-serif text-2xl text-gray-800"
+            >
+              Shree Marbles
+            </p>
+
+            <p
+              class="mt-2 text-sm text-gray-500"
+            >
+              Showroom Location
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <!-- ================= LOCATION DETAILS ================= -->
+
+      <div class="flex flex-col justify-center p-8 sm:p-10 lg:p-12">
+
+        <p
+          class="text-xs font-medium uppercase tracking-[0.25em] text-gray-500"
+        >
+          Find Us
+        </p>
+
+        <h3
+          class="mt-4 font-serif text-3xl sm:text-4xl"
+        >
+          Your Destination for
+          <br>
+          Timeless Marble
+        </h3>
+
+
+        <!-- ADDRESS -->
+
+        <div class="mt-10">
+
+          <p
+            class="text-xs font-medium uppercase tracking-[0.2em] text-gray-400"
+          >
+            Showroom Address
+          </p>
+
+          <p
+            class="mt-3 text-sm leading-7 text-gray-700 sm:text-base"
+          >
+            Your Showroom Address,
+            <br>
+            Your City, India
+          </p>
+
+        </div>
+
+
+        <!-- OPENING HOURS -->
+
+        <div class="mt-8">
+
+          <p
+            class="text-xs font-medium uppercase tracking-[0.2em] text-gray-400"
+          >
+            Opening Hours
+          </p>
+
+          <div class="mt-3 space-y-2 text-sm text-gray-700">
+
+            <div class="flex justify-between gap-6">
+              <span>Monday – Saturday</span>
+              <span>10:00 AM – 7:00 PM</span>
+            </div>
+
+            <div class="flex justify-between gap-6">
+              <span>Sunday</span>
+              <span>By Appointment</span>
+            </div>
+
+          </div>
+
+        </div>
+
+
+        <!-- BUTTON -->
+
+        <a
+          href="#"
+          class="mt-10 inline-flex w-fit items-center justify-center rounded-full border border-black bg-black px-8 py-3.5 text-xs font-medium uppercase tracking-[0.2em] text-white transition-all duration-300 hover:bg-transparent hover:text-black"
+        >
+          Get Directions
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ================= CONTACT CTA ================= -->
+
+<section class="bg-black py-20 text-white sm:py-24 lg:py-28">
+
+  <div class="mx-auto max-w-5xl px-5 text-center sm:px-6 lg:px-8">
+
+    <p
+      class="text-xs font-medium uppercase tracking-[0.3em] text-[#d6b47a]"
+    >
+      Start Your Project
+    </p>
+
+    <h2
+      class="mt-4 font-serif text-4xl font-medium leading-tight sm:text-5xl lg:text-6xl"
+    >
+      Have a Marble Project
+      <br>
+      in Mind?
+    </h2>
+
+    <p
+      class="mx-auto mt-6 max-w-2xl text-sm leading-7 text-white/65 sm:text-base sm:leading-8"
+    >
+      Let's bring your vision to life with handcrafted marble
+      mandirs, elegant fountains, and custom marble creations
+      designed especially for your space.
+    </p>
+
+    <a
+      href="#project-form"
+      class="mt-9 inline-flex items-center justify-center rounded-full border border-white bg-white px-8 py-3.5 text-xs font-medium uppercase tracking-[0.2em] text-black transition-all duration-300 hover:bg-transparent hover:text-white"
+    >
+      Start Your Project
+    </a>
+
+  </div>
+
+</section>
+
+</main>
+
+  <!-- ================= FOOTER ================= -->
+
+  <div id="footer-container"></div>
+
+
+<script src="./js/nav.js"></script>
+<script src="./js/hero-section.js"></script>
+<script src="./js/contact.js"></script>
+<script src="./js/footer.js"></script>
+
+
+
+</body>
+
+</html>

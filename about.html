@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+<meta
+name="viewport"
+content="width=device-width, initial-scale=1.0"
+
+>
+
+  <title>About Us | Shree Marbles</title>
+
+  <!-- Tailwind CSS -->
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+
+.about-story-image {
+  opacity: 0;
+  transform: translateX(-60px);
+  transition:
+    opacity 1.3s ease,
+    transform 1.3s ease;
+}
+
+.about-story-image.about-story-image-show {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.about-story-card {
+  opacity: 0;
+  transform: translateY(40px);
+  transition:
+    opacity 1s ease,
+    transform 1s ease;
+}
+
+.about-story-card.about-story-card-show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.about-mission-card {
+  opacity: 0;
+  transform: translateX(-50px);
+  transition:
+    opacity 1.2s ease,
+    transform 1.2s ease;
+}
+
+.about-mission-card.about-mission-card-show {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.about-vision-card {
+  opacity: 0;
+  transform: translateX(50px);
+  transition:
+    opacity 1.2s ease,
+    transform 1.2s ease;
+}
+
+.about-vision-card.about-vision-card-show {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.about-why-image {
+  opacity: 0;
+  transform: translateX(60px) scale(0.98);
+  transition:
+    opacity 1.3s ease,
+    transform 1.3s ease;
+}
+
+.about-why-image.about-why-image-show {
+  opacity: 1;
+  transform: translateX(0) scale(1);
+}
+
+/* WHO WE ARE CONTENT */
+
+.about-who-content {
+  opacity: 0;
+  transform: translateX(60px);
+  transition: opacity 1s ease, transform 1s ease;
+}
+
+.about-who-content.about-who-content-show {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+</style>
+
+</head>
+
+<body class="overflow-x-hidden">
+
+
+
+  <!-- ================= NAVBAR ================= -->
+
+  <div id="navbar-container"></div>
+
+  <!-- ================= MAIN ================= -->
+
+<main>
+
+  <!-- ================= ABOUT HERO ================= -->
+
+
+<div
+  id="heroSection"
+
+  data-image="./images/about/about-hero.jpg"
+
+  data-alt="Premium Marble Craftsmanship"
+
+  data-breadcrumb="Home / About Us"
+
+  data-eyebrow="About Shree Marbles"
+
+  data-title="Crafting <span class='block italic font-light'>Timeless Elegance.</span>"
+
+  data-description="Bringing together premium marble, skilled craftsmanship, and timeless design to create spaces that inspire."
+
+  data-button=""
+
+  data-link=""
+></div>
+
+  <!-- ================= WHO WE ARE ================= -->
+
+<section class="bg-white py-20 sm:py-24 lg:py-32">
+
+  <div
+    class="mx-auto grid max-w-7xl items-center gap-12 px-5 sm:px-6 lg:grid-cols-2 lg:gap-20 lg:px-8"
+  >
+
+    <!-- ================= IMAGE ================= -->
+
+    <div class="group overflow-hidden rounded-[24px]">
+
+      <img
+        src="./images/about/about-story.jpg"
+        alt="Shree Marbles craftsmanship"
+        class="h-[400px] w-full object-cover sm:h-[500px] about-story-image group-hover:scale-[1.03]"
+      >
+
+    </div>
+
+
+    <!-- ================= CONTENT ================= -->
+
+   <div class="about-who-content">
+
+      <!-- Small Heading -->
+      <p
+        class="mb-4 text-xs font-medium uppercase tracking-[0.3em] text-gray-500"
+      >
+        Who We Are
+      </p>
+
+
+      <!-- Main Heading -->
+      <h2
+       class="font-serif text-3xl font-medium leading-tight tracking-tight sm:text-4xl lg:text-5xl"
+      >
+        Where Stone Meets
+        <br>
+        Artistry
+      </h2>
+
+
+      <!-- Description -->
+      <p
+        class="mt-6 max-w-xl text-sm leading-7 text-gray-600 sm:text-base sm:leading-8"
+      >
+        At Shree Marbles, we believe marble is more than a material.
+        It is a timeless expression of craftsmanship, elegance, and
+        individuality.
+      </p>
+
+
+      <p
+        class="mt-5 max-w-xl text-sm leading-7 text-gray-600 sm:text-base sm:leading-8"
+      >
+        We bring together carefully selected natural stone, skilled
+        craftsmanship, and refined design to create marble solutions
+        that add character and lasting beauty to every space.
+      </p>
+
+
+      <!-- Divider -->
+     <div class="mt-8 h-px w-16 bg-[#8a8175]"></div>
+
+
+      <!-- Bottom Text -->
+      <p
+       class="mt-5 text-xs font-medium uppercase tracking-[0.25em] text-gray-500"
+      >
+        Premium Marble • Timeless Craftsmanship
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ================= OUR STORY ================= -->
+
+<section class="bg-neutral-100 py-20 sm:py-24 lg:py-32">
+
+  <div class="mx-auto max-w-7xl px-5 sm:px-6 lg:px-8">
+
+    <div class="grid items-center gap-12 lg:grid-cols-2 lg:gap-20">
+
+      <!-- ================= CONTENT ================= -->
+
+      <div>
+
+        <!-- Small Heading -->
+        <p
+         class="mb-4 text-xs font-medium uppercase tracking-[0.3em] text-gray-500"
+        >
+          Our Story
+        </p>
+
+
+        <!-- Main Heading -->
+       <h2 class="font-serif text-3xl font-normal leading-tight tracking-tight sm:text-4xl lg:text-5xl">
+          A Passion for
+          <br>
+          Exceptional Stone
+        </h2>
+
+
+        <!-- Paragraph 1 -->
+        <p
+          class="mt-6 text-sm leading-7 text-gray-600 sm:text-base sm:leading-8"
+        >
+          Our journey is driven by a simple belief — marble is more than
+          a material. It is a natural expression of character, elegance,
+          and permanence.
+        </p>
+
+
+        <!-- Paragraph 2 -->
+        <p
+          class="mt-5 text-sm leading-7 text-gray-600 sm:text-base sm:leading-8"
+        >
+          Every piece of natural stone carries its own unique character.
+          At Shree Marbles, we respect that individuality and combine it
+          with thoughtful design and skilled craftsmanship to create
+          spaces that feel timeless.
+        </p>
+
+
+        <!-- Paragraph 3 -->
+        <p
+          class="mt-5 text-sm leading-7 text-gray-600 sm:text-base sm:leading-8"
+        >
+          From traditional marble craftsmanship to contemporary
+          architectural designs, our approach continues to evolve while
+          staying rooted in quality, precision, and attention to detail.
+        </p>
+
+      </div>
+
+
+      <!-- ================= STORY HIGHLIGHTS ================= -->
+
+      <div class="border-t border-gray-300 lg:border-t-0">
+
+        <!-- Highlight 01 -->
+      <div class="group border-b border-gray-300 py-7 first:pt-0 lg:py-8 about-story-card transition-all duration-300 hover:px-3">
+
+          <div class="flex items-start gap-6">
+
+            <span class="text-xs font-medium tracking-wider text-gray-400 transition-colors duration-300 group-hover:text-gray-900">
+              01
+            </span>
+
+            <div>
+
+              <h3 class="font-serif text-2xl sm:text-3xl transition-transform duration-300 group-hover:translate-x-1">
+              Natural Beauty
+              </h3>
+
+              <p class="mt-3 text-sm leading-7 text-gray-600">
+                We celebrate the natural patterns, textures, and character
+                that make every stone unique.
+              </p>
+
+            </div>
+
+          </div>
+
+        </div>
+
+
+        <!-- Highlight 02 -->
+       <div class="group border-b border-gray-300 py-7 lg:py-8 about-story-card transition-all duration-300 hover:px-3">
+
+          <div class="flex items-start gap-6">
+
+            <span class="text-xs font-medium tracking-wider text-gray-400 transition-colors duration-300 group-hover:text-gray-900">
+              02
+            </span>
+
+            <div>
+
+              <h3 class="font-serif text-2xl sm:text-3xl transition-transform duration-300 group-hover:translate-x-1">
+                Refined Craft
+              </h3>
+
+              <p class="mt-3 text-sm leading-7 text-gray-600">
+                Skilled craftsmanship transforms premium marble into
+                distinctive and lasting creations.
+              </p>
+
+            </div>
+
+          </div>
+
+        </div>
+
+
+        <!-- Highlight 03 -->
+      <div class="group border-b border-gray-300 py-7 lg:py-8 about-story-card transition-all duration-300 hover:px-3">
+
+          <div class="flex items-start gap-6">
+
+            <span class="text-xs font-medium tracking-wider text-gray-400 transition-colors duration-300 group-hover:text-gray-900">
+              03
+            </span>
+
+            <div>
+
+              <h3 class="font-serif text-2xl sm:text-3xl transition-transform duration-300 group-hover:translate-x-1">
+                Timeless Design
+              </h3>
+
+              <p class="mt-3 text-sm leading-7 text-gray-600">
+                Our designs are created to remain elegant and meaningful
+                for years to come.
+              </p>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ================= MISSION & VISION ================= -->
+
+<section
+  class="relative overflow-hidden bg-cover bg-center bg-no-repeat py-20 text-white sm:py-24 lg:py-32"
+  style="background-image: url('./images/about/dark-marble.jpg');"
+>
+
+  <!-- Dark Overlay -->
+ <div class="absolute inset-0 bg-black/25"></div>
+
+
+  <!-- Content -->
+  <div
+    class="relative z-10 mx-auto max-w-7xl px-5 sm:px-6 lg:px-8"
+  >
+
+    <!-- Section Heading -->
+
+    <div class="max-w-2xl">
+
+      <p
+        class="text-xs font-medium uppercase tracking-[0.3em] text-white/60"
+      >
+        What Drives Us
+      </p>
+
+      <h2
+        class="mt-4 font-serif text-3xl font-medium leading-tight sm:text-4xl lg:text-5xl"
+      >
+        Built on Quality.
+        <br>
+        Driven by Passion.
+      </h2>
+
+    </div>
+
+
+    <!-- Mission & Vision -->
+
+    <div
+      class="mt-14 grid gap-px bg-white/30 md:grid-cols-2"
+    >
+
+      <!-- ================= MISSION ================= -->
+
+ <div class="group bg-black/45 p-8 sm:p-10 lg:p-12 backdrop-blur-[2px] about-mission-card transition-colors duration-300 hover:bg-black/55">
+
+        <span
+         class="text-xs font-medium tracking-[0.2em] text-white/50 transition-colors duration-300 group-hover:text-white"
+        >
+          01
+        </span>
+
+<h3
+  class="mt-8 font-serif text-3xl sm:text-4xl transition-transform duration-300 group-hover:translate-x-1"
+>
+  Our Mission
+</h3>
+
+        <div class="mt-6 h-px w-12 bg-white/50"></div>
+
+        <p
+          class="mt-6 text-sm leading-7 text-white/75 sm:text-base sm:leading-8"
+        >
+          Our mission is to bring exceptional marble craftsmanship
+          into every space we touch. We strive to combine premium
+          natural stone, thoughtful design, and precise craftsmanship
+          to create products that stand the test of time.
+        </p>
+
+        <p
+          class="mt-5 text-sm leading-7 text-white/75 sm:text-base sm:leading-8"
+        >
+          Every project is approached with care, from selecting the
+          right stone to delivering a finished creation that reflects
+          quality and individuality.
+        </p>
+
+      </div>
+
+
+      <!-- ================= VISION ================= -->
+
+      <div class="group bg-black/45 p-8 sm:p-10 lg:p-12 backdrop-blur-[2px] about-vision-card transition-colors duration-300 hover:bg-black/55">
+
+        <span
+          class="text-xs font-medium tracking-[0.2em] text-white/50 transition-colors duration-300 group-hover:text-white"
+        >
+          02
+        </span>
+
+      <h3
+  class="mt-8 font-serif text-3xl sm:text-4xl transition-transform duration-300 group-hover:translate-x-1"
+>
+  Our Vision
+</h3>
+
+        <div class="mt-6 h-px w-12 bg-white/50"></div>
+
+        <p
+          class="mt-6 text-sm leading-7 text-white/75 sm:text-base sm:leading-8"
+        >
+          Our vision is to redefine the way natural stone becomes
+          part of modern living. We aim to create timeless marble
+          pieces that bring together traditional artistry and
+          contemporary elegance.
+        </p>
+
+        <p
+          class="mt-5 text-sm leading-7 text-white/75 sm:text-base sm:leading-8"
+        >
+          Through continuous innovation and dedication to craftsmanship,
+          we aspire to become a trusted name for distinctive marble
+          solutions and architectural creations.
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ================= WHY CHOOSE US ================= -->
+
+<section class="bg-[#f5f3ef] py-20 sm:py-24 lg:py-32">
+
+  <div class="mx-auto max-w-7xl px-5 sm:px-6 lg:px-8">
+
+    <!-- TOP CONTENT -->
+
+    <div class="grid items-end gap-10 lg:grid-cols-2 lg:gap-20">
+
+      <!-- LEFT -->
+
+      <div>
+
+        <p
+          class="text-xs font-medium uppercase tracking-[0.3em] text-gray-500"
+        >
+          Why Choose Us
+        </p>
+
+        <h2
+          class="mt-4 font-serif text-4xl font-normal leading-[1.1] sm:text-5xl lg:text-6xl"
+        >
+          Excellence in
+          <br>
+          Every Detail
+        </h2>
+
+        <p
+          class="mt-6 max-w-xl text-sm leading-7 text-gray-600 sm:text-base sm:leading-8"
+        >
+          From carefully selected natural stone to refined
+          craftsmanship, every detail is thoughtfully considered
+          to create marble solutions that are beautiful,
+          distinctive, and built to last.
+        </p>
+
+      </div>
+
+
+      <!-- RIGHT IMAGE -->
+
+   <div class="group overflow-hidden rounded-[24px]">
+
+        <img
+          src="./images/about/why-choose-us.jpg"
+          alt="Premium marble craftsmanship at Shree Marbles"
+        class="h-[280px] w-full object-cover sm:h-[350px] lg:h-[400px] about-why-image group-hover:scale-[1.03]"
+        >
+
+      </div>
+
+    </div>
+
+
+    <!-- FEATURES -->
+
+    <div class="mt-16 border-t border-gray-300">
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4">
+
+        <!-- FEATURE 01 -->
+
+      <div class="group border-b border-gray-300 py-8 sm:border-r sm:px-7 lg:border-b-0 transition-all duration-300 hover:px-3">
+
+<span class="text-xs font-medium tracking-[0.2em] text-gray-400 transition-colors duration-300 group-hover:text-gray-900">
+  01
+</span>
+
+         <h3 class="mt-6 font-serif text-2xl transition-transform duration-300 group-hover:translate-x-1">
+        Premium Quality
+          </h3>
+
+          <p class="mt-4 text-sm leading-7 text-gray-600">
+            Carefully selected natural marble with exceptional
+            beauty, durability, texture, and character.
+          </p>
+
+        </div>
+
+
+        <!-- FEATURE 02 -->
+
+        <div
+         class="group border-b border-gray-300 py-8 sm:px-7 lg:border-b-0 lg:border-r transition-all duration-300 hover:px-3"
+        >
+
+          <span
+           class="text-xs font-medium tracking-[0.2em] text-gray-400 transition-colors duration-300 group-hover:text-gray-900"
+          >
+            02
+          </span>
+
+          <h3 class="mt-6 font-serif text-2xl transition-transform duration-300 group-hover:translate-x-1">
+            Skilled Craftsmanship
+          </h3>
+
+          <p class="mt-4 text-sm leading-7 text-gray-600">
+            Experienced artisans bring precision, patience,
+            and attention to detail to every creation.
+          </p>
+
+        </div>
+
+
+        <!-- FEATURE 03 -->
+
+        <div
+         class="group border-b border-gray-300 py-8 sm:border-r sm:px-7 lg:border-b-0 transition-all duration-300 hover:px-3"
+        >
+
+          <span
+            class="text-xs font-medium tracking-[0.2em] text-gray-400 transition-colors duration-300 group-hover:text-gray-900"
+          >
+            03
+          </span>
+
+          <h3 class="mt-6 font-serif text-2xl transition-transform duration-300 group-hover:translate-x-1">
+            Custom Designs
+          </h3>
+
+          <p class="mt-4 text-sm leading-7 text-gray-600">
+            Thoughtfully designed marble solutions tailored
+            to your space, style, and requirements.
+          </p>
+
+        </div>
+
+
+        <!-- FEATURE 04 -->
+
+        <div class="group py-8 sm:px-7 transition-all duration-300 hover:px-3">
+
+          <span
+            class="text-xs font-medium tracking-[0.2em] text-gray-400 transition-colors duration-300 group-hover:text-gray-900"
+          >
+            04
+          </span>
+
+          <h3 class="mt-6 font-serif text-2xl transition-transform duration-300 group-hover:translate-x-1">
+            Trusted Service
+          </h3>
+
+          <p class="mt-4 text-sm leading-7 text-gray-600">
+            A smooth experience from product selection and
+            customization to final delivery.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ================= ABOUT CTA ================= -->
+
+<section class="bg-black py-20 text-white sm:py-24 lg:py-32">
+
+  <div class="mx-auto max-w-5xl px-5 text-center sm:px-6 lg:px-8">
+
+    <p
+      class="text-xs font-medium uppercase tracking-[0.3em] text-white/50"
+    >
+      Bring Your Vision to Life
+    </p>
+
+    <h2
+      class="mt-5 font-serif text-4xl font-medium leading-tight sm:text-5xl lg:text-6xl"
+    >
+      Let's Create Something
+      <br>
+      Timeless
+    </h2>
+
+    <p
+      class="mx-auto mt-6 max-w-2xl text-sm leading-7 text-white/65 sm:text-base sm:leading-8"
+    >
+      From elegant marble interiors to handcrafted architectural
+      creations, we bring together natural stone, skilled craftsmanship,
+      and thoughtful design to create something truly distinctive.
+    </p>
+
+    <div class="mt-10 flex flex-col justify-center gap-4 sm:flex-row">
+
+      <a
+        href="contact.html"
+        class="border border-white bg-white px-7 py-3 text-xs font-medium uppercase tracking-[0.2em] text-black transition-all duration-300 hover:bg-transparent hover:text-white"
+      >
+        Contact Us
+      </a>
+
+      <a
+        href="index.html#featured-categories-container"
+        class="border border-white/30 px-7 py-3 text-xs font-medium uppercase tracking-[0.2em] text-white transition-all duration-300 hover:border-white"
+      >
+        Explore Collection
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+</main>
+
+  <!-- ================= FOOTER ================= -->
+
+  <div id="footer-container"></div>
+
+  <!-- ================= JAVASCRIPT ================= -->
+
+
+
+<script src="./js/nav.js"></script>
+<script src="./js/hero-section.js"></script>
+<script src="./js/about.js"></script>
+<script src="./js/footer.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,149 @@
+/* =========================
+   BLOG PAGE
+========================= */
+
+html {
+  scroll-behavior: smooth;
+}
+
+.blog-hero {
+  position: relative;
+  overflow: hidden;
+}
+
+/* =========================
+   BLOG SCROLL ANIMATIONS
+========================= */
+
+.blog-reveal {
+  opacity: 0;
+  transform: translateY(70px);
+  transition:
+    opacity 1.4s ease,
+    transform 1.4s ease;
+}
+
+.blog-reveal.blog-show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+/* LEFT SIDE ANIMATION */
+
+.blog-reveal-left {
+  opacity: 0;
+  transform: translateX(-80px);
+  transition:
+    opacity 1.5s ease,
+    transform 1.5s ease;
+}
+
+.blog-reveal-left.blog-show {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+
+/* RIGHT SIDE ANIMATION */
+
+.blog-reveal-right {
+  opacity: 0;
+  transform: translateX(80px);
+  transition:
+    opacity 1.5s ease,
+    transform 1.5s ease;
+}
+
+.blog-reveal-right.blog-show {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+
+/* SCALE ANIMATION */
+
+.blog-reveal-scale {
+  opacity: 0;
+  transform: scale(0.94);
+  transition:
+    opacity 1.5s ease,
+    transform 1.5s ease;
+}
+
+.blog-reveal-scale.blog-show {
+  opacity: 1;
+  transform: scale(1);
+}
+
+
+/* =========================
+   CATEGORY CARD ANIMATION
+========================= */
+
+.blog-card {
+  transform: translateY(50px);
+  transition: transform 1.2s ease;
+}
+
+.blog-card.blog-card-show {
+  transform: translateY(0);
+}
+
+
+/* =========================
+   BLOG IMAGE & CARD ROUNDED CORNERS
+========================= */
+
+/* Featured Story */
+#blogFeatured img {
+  border-radius: 16px;
+}
+
+/* Journal Category Cards */
+#blogCategories article {
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+/* Latest Article Cards */
+#blogLatest article {
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+#blogLatest article img {
+  border-radius: 16px;
+}
+
+/* Inside Our Craft */
+#blogCraftsmanship img {
+  border-radius: 16px;
+}
+
+/* From Our Workshop */
+#blogWorkshop img {
+  border-radius: 16px;
+}
+
+/* Must Read */
+#blogMustRead img {
+  border-radius: 16px;
+}
+
+/* =========================
+   MUST READ CARD ANIMATION
+========================= */
+
+.must-read-card {
+  opacity: 0;
+  transform: translateX(-40px);
+  transition:
+    opacity 1.2s ease,
+    transform 1.2s ease;
+}
+
+.must-read-card.must-read-show {
+  opacity: 1;
+  transform: translateX(0);
+}
